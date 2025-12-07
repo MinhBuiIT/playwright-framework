@@ -1,0 +1,31 @@
+{
+  "name": "practice-p1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:demo": "cross-env ENV_FILE=demo npx playwright test",
+    "test:dev": "cross-env ENV_FILE=dev npx playwright test",
+    "test:demo:cr:hd": "cross-env ENV_FILE=demo npx playwright test --headed --project=chromium",
+    "test:demo:ff:hd": "cross-env ENV_FILE=demo npx playwright test --headed --project=firefox",
+    "test:demo:cr": "cross-env ENV_FILE=demo npx playwright test --project=chromium",
+    "test:demo:ff": "cross-env ENV_FILE=demo npx playwright test --project=firefox",
+    "test:demo:ui": "cross-env ENV_FILE=demo npx playwright test --ui",
+    "test:demo:cr:dev": "cross-env ENV_FILE=demo npx playwright test --project=chromium --grep=@dev",
+    "test:demo:cr:fail": "cross-env ENV_FILE=demo npx playwright test --project=chromium --last-failed",
+    "api-test:demo": "cross-env ENV_FILE=demo npx playwright test --project=api-tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.3"
+  }
+}
